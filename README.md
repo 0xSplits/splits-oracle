@@ -1,6 +1,6 @@
 # splits-oracle
 
-[Docs](https://splits.org/protocol/docs/core/oracle)
+[Docs](https://github.com/0xSplits/protocol/blob/main/docs/oracle.md)
 
 ## What
 
